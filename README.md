@@ -3,7 +3,7 @@
 **Author:** Dawood Javed Malik , Hafiz Muhammad Ahmad , Abdullah Malik , Abdullah Hanif  
 **Registration Number:** `2025-AI-401`, `2025-AI-392` , `2025-AI-397` , `2025-AI-421` 
 **Course:** Programming for AI — Project 1: ETL + EDA Pipeline  
-**Institution:** University of Engineering and Technology (UET) Lahore  
+**Institution:** University of Engineering and Technology (UET) Lahore. 
 
 ---
 
