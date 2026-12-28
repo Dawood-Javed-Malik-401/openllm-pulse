@@ -3,3 +3,5 @@ src/
 data/
 *.py
 requirements.txt
+.env
+.env.*
